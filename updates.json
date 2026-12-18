@@ -3,6 +3,17 @@
     "zotquery@poesein.github.io": {
       "updates": [
         {
+          "version": "3.1.38",
+          "update_link": "https://github.com/poesein/ZotQuery/releases/download/v3.1.38/ZotQuery-3.1.38.xpi",
+          "update_hash": "sha256:0bc6743ae42bc4e74352335abd6049fae3ff689779e9fa31ea05b8559ef1235b",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "10.0",
+              "strict_max_version": "10.0.*"
+            }
+          }
+        },
+        {
           "version": "3.1.26",
           "update_link": "https://github.com/poesein/ZotQuery/releases/download/v3.1.26/ZotQuery-3.1.26.xpi",
           "update_hash": "sha256:73780e348496fd00c49ffe3ed4823078fcebbdcdf0dc09f07aaad3048ae1b7ce",
